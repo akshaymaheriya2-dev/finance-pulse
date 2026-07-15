@@ -1,0 +1,11 @@
+# Local Database (CRITICAL)
+finance_pulse.db
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# System files
+.DS_Store
+.env
